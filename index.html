@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditioning Control Systems, Inc. | Commercial HVAC Contractor in NYC</title>
+<meta name="description" content="CCS Inc. is a full-service mechanical contractor, specializing in commercial and retail HVAC maintenance, repairs, and installation in the NYC area since 1980.">
+<meta name="google-site-verification" content="j1oL6aC21YFyI33mPqx-lHag6nkyIvlSufrFoty30Yc">
+<link rel="canonical" href="https://www.conditioningcontrol.com/">
+<meta property="og:title" content="Conditioning Control Systems, Inc. | Commercial HVAC Contractor in NYC">
+<meta property="og:description" content="Full-service commercial and retail HVAC maintenance, repairs, and installation in NYC since 1980.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.conditioningcontrol.com/">
+<meta property="og:image" content="https://www.conditioningcontrol.com/images/hero-skyline.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1b2d">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Helps Google show your address, phone and office hours in search results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Conditioning Control Systems, Inc.",
+  "alternateName": "CCS Inc.",
+  "url": "https://www.conditioningcontrol.com/",
+  "telephone": "+1-201-569-1716",
+  "email": "office@conditioningcontrol.com",
+  "foundingDate": "1980",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "20 Worth Street",
+    "addressLocality": "South Hackensack",
+    "addressRegion": "NJ",
+    "postalCode": "07606",
+    "addressCountry": "US"
+  },
+  "areaServed": "New York City",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "07:00",
+    "closes": "16:00"
+  }
+}
+</script>
+
+<style>
+  :root {
+    --ink: #0f1b2d;
+    --ink-2: #1c2b42;
+    --paper: #f6f4ef;
+    --paper-2: #ebe7de;
+    --text: #1d2430;
+    --muted: #5b6472;
+    --accent: #c8622d;       /* copper: warm counterpoint to the cool navy */
+    --accent-dark: #a54e22;
+    --line: #d9d4c8;
+    --radius: 10px;
+    --max: 1180px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--text);
+    font: 400 1.0625rem/1.65 "Source Sans 3", system-ui, sans-serif;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: "Archivo", system-ui, sans-serif; line-height: 1.15; margin: 0; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+  .eyebrow {
+    font: 700 .78rem/1 "Archivo", sans-serif;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+    margin: 0 0 14px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; border-radius: 6px; border: 2px solid transparent;
+    font: 700 .95rem/1 "Archivo", sans-serif; text-decoration: none; cursor: pointer;
+    transition: background .15s, border-color .15s, color .15s;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-ghost { border-color: rgba(255,255,255,.55); color: #fff; }
+  .btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--ink); color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+  .brand { text-decoration: none; display: flex; flex-direction: column; line-height: 1.1; }
+  .brand strong { font: 800 1.35rem "Archivo", sans-serif; letter-spacing: .02em; }
+  .brand span { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+  .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
+  .nav ul a { text-decoration: none; font: 600 .9rem "Archivo", sans-serif; letter-spacing: .06em; opacity: .85; }
+  .nav ul a:hover { opacity: 1; color: #f0b48f; }
+  .nav .call { padding: 10px 16px; font-size: .9rem; }
+  .menu-toggle { display: none; background: none; border: 0; color: #fff; font-size: 1.6rem; cursor: pointer; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; color: #fff; min-height: 78vh; display: flex; align-items: center;
+    background:
+      linear-gradient(100deg, rgba(15,27,45,.94) 0%, rgba(15,27,45,.75) 45%, rgba(15,27,45,.35) 100%),
+      url("images/hero-skyline.webp") center/cover no-repeat;
+  }
+  .hero .wrap { padding-top: 80px; padding-bottom: 80px; }
+  .hero h1 { font-size: clamp(2.3rem, 5.5vw, 4.2rem); font-weight: 800; max-width: 14ch; }
+  .hero p.lead { font-size: 1.2rem; max-width: 46ch; opacity: .9; margin: 20px 0 32px; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .badge-247 {
+    display: inline-flex; align-items: center; gap: 8px; margin-bottom: 22px;
+    background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+    padding: 6px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600;
+  }
+  .badge-247 i { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 4px rgba(74,222,128,.25); }
+
+  /* ---------- Stats ---------- */
+  .stats { background: var(--ink-2); color: #fff; }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 34px 20px; border-left: 1px solid rgba(255,255,255,.1); }
+  .stat:first-child { border-left: 0; }
+  .stat b { display: block; font: 800 2.4rem/1 "Archivo", sans-serif; color: #f0b48f; }
+  .stat span { display: block; margin-top: 8px; font-size: .95rem; opacity: .8; }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 96px 0; }
+  .section-head { max-width: 640px; margin-bottom: 48px; }
+  .section-head h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); }
+  .section-head p { color: var(--muted); margin: 14px 0 0; }
+
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform .2s, box-shadow .2s;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(15,27,45,.1); }
+  .card img { aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+  .card .body { padding: 22px 24px 26px; }
+  .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+  .card p { margin: 0; color: var(--muted); font-size: 1rem; }
+
+  /* ---------- About ---------- */
+  .about { background: var(--paper-2); }
+  .about .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+  .about h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin-bottom: 20px; }
+  .about p { margin: 0 0 16px; }
+  .about img { border-radius: var(--radius); aspect-ratio: 3/4; object-fit: cover; width: 100%; }
+  .checks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 10px; }
+  .checks li { padding-left: 30px; position: relative; font-weight: 600; }
+  .checks li::before {
+    content: ""; position: absolute; left: 0; top: 5px; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='white'%3E%3Cpath d='M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z'/%3E%3C/svg%3E") center/13px no-repeat;
+  }
+
+  /* ---------- Platforms ---------- */
+  .platforms { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  .platforms p { text-align: center; color: var(--muted); font-weight: 600; margin: 0 0 24px; }
+  .logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 48px; }
+  .logos img { width: 110px; height: 110px; object-fit: contain; filter: grayscale(1) brightness(.35); opacity: .8; transition: opacity .2s; }
+  .logos img:hover { opacity: 1; }
+
+  /* ---------- Contact ---------- */
+  .contact .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: 56px; }
+  .contact h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin-bottom: 16px; }
+  .contact .info p { color: var(--muted); }
+  .info-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 18px; }
+  .info-list li { display: flex; gap: 14px; }
+  .info-list .ico { flex: none; width: 42px; height: 42px; border-radius: 8px; background: var(--ink); color: #fff; display: grid; place-items: center; }
+  .info-list small { display: block; color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+  .info-list a { text-decoration: none; font-weight: 600; }
+  .info-list .hours { display: block; font-weight: 600; }
+  .info-list .hours-note { display: block; color: var(--muted); font-size: .95rem; margin-top: 2px; }
+  .info-list a:hover { color: var(--accent); }
+
+  form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  form .full { grid-column: 1 / -1; }
+  label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: 6px; }
+  input, select, textarea {
+    width: 100%; font: inherit; padding: 12px 14px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--paper); color: var(--text);
+  }
+  input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  textarea { min-height: 130px; resize: vertical; }
+  .hp { position: absolute; left: -9999px; }
+  .form-note { font-size: .85rem; color: var(--muted); margin: 0; }
+  .form-status { font-weight: 600; margin: 0; }
+
+  /* ---------- Footer ---------- */
+  footer { background: var(--ink); color: rgba(255,255,255,.75); padding: 40px 0; font-size: .92rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: #fff; }
+
+  /* ---------- Mobile ---------- */
+  .mobile-call { display: none; }
+  @media (max-width: 900px) {
+    .services { grid-template-columns: repeat(2, 1fr); }
+    .about .wrap, .contact .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .about img { aspect-ratio: 4/3; }
+    .stats .wrap { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(3) { border-left: 0; }
+    .stat { border-top: 1px solid rgba(255,255,255,.1); }
+  }
+  @media (max-width: 720px) {
+    .menu-toggle { display: block; }
+    .nav .call { display: none; }
+    .nav ul {
+      display: none; position: absolute; top: 68px; left: 0; right: 0;
+      flex-direction: column; gap: 0; background: var(--ink); padding: 8px 20px 20px;
+    }
+    .nav ul.open { display: flex; }
+    .nav ul a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .services { grid-template-columns: 1fr; }
+    section.block { padding: 64px 0; }
+    form { grid-template-columns: 1fr; padding: 22px; }
+    .hero { min-height: 70vh; }
+    /* Sticky tap-to-call bar for phones */
+    .mobile-call {
+      display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      justify-content: center; align-items: center; gap: 8px;
+      background: var(--accent); color: #fff; padding: 15px; text-decoration: none;
+      font: 700 1rem "Archivo", sans-serif;
+    }
+    body { padding-bottom: 54px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="CCS Inc. home">
+      <strong>CCS Inc.</strong>
+      <span>Conditioning Control Systems</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu">
+      <li><a href="#services">SERVICES</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+    <a class="btn btn-primary call" href="tel:+12015691716">&#9742; 201-569-1716</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="badge-247"><i></i> Serving NYC since 1980</div>
+      <h1>NYC's White Glove HVAC Contractors</h1>
+      <p class="lead">Commercial, retail and industrial HVAC maintenance, repairs and installations. Expert, personalized service since 1980.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Request a Quote</a>
+        <a class="btn btn-ghost" href="#services">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>600+</b><span>Completed installs &amp; replacements</span></div>
+      <div class="stat"><b>A</b><span>ServiceChannel vendor scorecard rating</span></div>
+      <div class="stat"><b>34 min</b><span>Average emergency response time for contract clients</span></div>
+      <div class="stat"><b>89</b><span>Monthly PM service locations</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>Commercial, Retail, Industrial</h2>
+        <p>One accountable contractor for everything from routine maintenance to complex system replacements.</p>
+      </div>
+      <div class="services">
+        <article class="card">
+          <img src="images/maintenance.jpg" alt="Two CCS technicians servicing rooftop HVAC units" loading="lazy">
+          <div class="body">
+            <h3>Preventative Maintenance</h3>
+            <p>We understand the importance of keeping your HVAC system running smoothly to minimize downtime. Our specialty is monthly and bi-monthly service for retail stores and corporate offices.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/repairs.jpg" alt="CCS service van fleet" loading="lazy">
+          <div class="body">
+            <h3>HVAC Service &amp; Repairs</h3>
+            <p>Clients with a service agreement get 24/7 emergency repair coverage, with response times that cannot be beat. Qualified technicians will always be available, and prepared.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/installations.jpg" alt="CCS employee reviewing a newly installed unit" loading="lazy">
+          <div class="body">
+            <h3>Turn-key Installations</h3>
+            <p>From concept to commissioning, we will install a system that meets your needs and fits within your budget. We specialize in complex system replacements and challenging unit retrofits.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/cooling-tower.jpg" alt="Rooftop cooling tower serviced by CCS" loading="lazy">
+          <div class="body">
+            <h3>Cooling Tower Treatment</h3>
+            <p>In addition to mechanical services, we provide chemical water treatment and testing to bring your tower into full compliance with NYC Chapter 8 regulations.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/controls.jpg" alt="Technicians wiring an HVAC control panel" loading="lazy">
+          <div class="body">
+            <h3>Controls &amp; BMS</h3>
+            <p>As experts in control systems, we can wire new installs, bring existing systems online, or employ cutting-edge technology to optimize energy performance.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/consulting.jpg" alt="CCS consultant reviewing system gauges" loading="lazy">
+          <div class="body">
+            <h3>Consulting</h3>
+            <p>40+ years of experience installing and servicing HVAC systems in NYC have given us unrivaled trade insights. We offer consulting and commissioning services.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block about" id="about">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">About CCS</p>
+        <h2>A History of HVAC Excellence</h2>
+        <p>For over 40 years, CCS has provided full-service mechanical contracting services to the NYC area.</p>
+        <p>Our clients appreciate that we have kept our company small enough to provide expert and personalized service, but large enough to handle any job. We proudly self-perform all work.</p>
+        <ul class="checks">
+          <li>Over 40 years in the NYC market</li>
+          <li>All work self-performed by our own team</li>
+          <li>24/7 emergency coverage for clients under a service agreement</li>
+        </ul>
+        <p style="margin-top:28px"><a class="btn btn-primary" href="#contact">Talk to Our Team</a></p>
+      </div>
+      <img src="images/about-crane.jpg" alt="Crane lifting an HVAC unit onto a Manhattan rooftop" loading="lazy">
+    </div>
+  </section>
+
+  <div class="platforms">
+    <div class="wrap">
+      <p>Integrated with the facility management platforms you already use</p>
+      <div class="logos">
+        <img src="images/logo-servicechannel.png" alt="ServiceChannel" loading="lazy">
+        <img src="images/logo-corrigo.png" alt="Corrigo" loading="lazy">
+        <img src="images/logo-tririga.png" alt="IBM Tririga" loading="lazy">
+        <img src="images/logo-coupa.png" alt="Coupa" loading="lazy">
+        <img src="images/logo-constrafor.png" alt="Constrafor" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <div class="info">
+        <p class="eyebrow">Contact</p>
+        <h2>Want to learn more? Ready to start a project?</h2>
+        <p>Send us a message to get a quote or find out how we may best serve your company's HVAC needs.</p>
+        <ul class="info-list">
+          <li><span class="ico">&#9742;</span><div><small>Phone</small><a href="tel:+12015691716">201-569-1716</a></div></li>
+          <li><span class="ico">&#9993;</span><div><small>Email</small><a href="mailto:office@conditioningcontrol.com">office@conditioningcontrol.com</a></div></li>
+          <li><span class="ico">&#9719;</span><div><small>Office hours</small><span class="hours">Monday to Friday, 7am to 4pm</span><span class="hours-note">Service-agreement clients have 24/7 access to on-call technicians.</span></div></li>
+          <li><span class="ico">&#9873;</span><div><small>Office</small><a href="https://maps.google.com/?q=20+Worth+Street,+South+Hackensack,+NJ+07606" target="_blank" rel="noopener">20 Worth Street<br>South Hackensack, NJ 07606</a></div></li>
+        </ul>
+      </div>
+
+      <!-- Replace YOUR_FORM_ID with your Formspree form ID (see README) -->
+      <form id="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
+        <div><label for="company">Company</label><input id="company" name="company" autocomplete="organization"></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="full">
+          <label for="service">How can we help?</label>
+          <select id="service" name="service">
+            <option>Request a quote</option>
+            <option>Preventative maintenance agreement</option>
+            <option>Service &amp; repairs</option>
+            <option>Installation / replacement</option>
+            <option>Cooling tower treatment</option>
+            <option>Controls &amp; BMS</option>
+            <option>Consulting</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="full"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="full"><button class="btn btn-primary" type="submit">Send Message</button></div>
+        <p class="form-status full" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Conditioning Control Systems, Inc. All rights reserved.</span>
+    <span>Office: Mon&ndash;Fri, 7am&ndash;4pm &middot; <a href="tel:+12015691716">201-569-1716</a> &middot; <a href="mailto:office@conditioningcontrol.com">office@conditioningcontrol.com</a></span>
+  </div>
+</footer>
+
+<a class="mobile-call" href="tel:+12015691716">&#9742; Call the office: 201-569-1716</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  // Submit the form without leaving the page
+  const form = document.getElementById('quote-form');
+  const status = document.getElementById('form-status');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.textContent = 'Sending…';
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (res.ok) { form.reset(); status.textContent = 'Thanks for submitting! We will be in touch.'; }
+      else { status.textContent = 'Something went wrong. Please call 201-569-1716 or email office@conditioningcontrol.com.'; }
+    } catch {
+      status.textContent = 'Something went wrong. Please call 201-569-1716 or email office@conditioningcontrol.com.';
+    }
+  });
+</script>
+</body>
+</html>
